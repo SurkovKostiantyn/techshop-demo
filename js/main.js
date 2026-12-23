@@ -1,4 +1,4 @@
-import { calcTotal } from "./cart.js";
+import { calcTotal, countItems } from "./cart.js";
 
 const items = [
   { name: "Навушники", price: 1200, quantity: 1 },
@@ -6,3 +6,4 @@ const items = [
 ];
 
 document.querySelector("#total").textContent = `${calcTotal(items)} грн`;
+document.querySelector("#count").textContent = countItems(items);
